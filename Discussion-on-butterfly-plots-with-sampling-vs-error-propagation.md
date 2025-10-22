@@ -1,9 +1,12 @@
 On butterfly/bowtie plots
-#gammapy
-#### Error propagation theory
+
+
 
 We are interested in the fitted spectrum of a given source, which is represented by the spectral model $\Phi(E | \Theta)$.  We can perform a log-likelihood spectral fit to obtain $(\Theta_i)$ a vector of best-fit parameters with the associated covariance matrix $C_{ij}$. 
 To represent the result one can try to represent the uncertainty on the fitted spectrum $\Phi(E | \Theta_i)$ at any given energy $E$. 
+
+#### Error propagation theory
+
 To do so, we can apply error propagation. It is based on the linear combination of multi-normal random variables: $S=\sum_i a_i X_i = aX$, where $X_i$ is a multi-normal with mean value $\mu = (\mu_i)$ and covariance $C = (C_{ij})$. 
 
 $S$ is a normal random variable of mean $a\mu = \sum_i a_i \mu_i$ and variance $a C ^t c = \sum_{i,j} a_ia_jC_{ij}$ 
@@ -20,6 +23,7 @@ $$\sigma_{\log \Phi(E)}^2 = \nabla \log \Phi(E)\ C\ ^t\nabla \log\Phi(E) = \fra
 
 
 #### The case of a simple powerlaw
+
 Here we assume $\Phi(E) = \Phi_0 \left(\frac{E}{E_r}\right)^{-\Gamma}$. Two best-fit parameters are obtained $\hat{\Phi}_0$ and $\hat\Gamma$. We assume there is no correlation between them so that the covariance is purely diagonal with error terms $\sigma_\Phi$ and $\sigma_\Gamma$. 
 The extrapolated relative uncertainty is given by:
 $$\frac{\sigma_{\Phi(E)}^2}{\Phi(E)^2} = \frac{\sigma_\Phi^2}{\hat\Phi_0^2} + \log \left(\frac{E}{E_r}\right)^2\sigma_\Gamma^2$$
