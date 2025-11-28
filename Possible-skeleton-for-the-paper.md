@@ -18,7 +18,7 @@ For more throwing in many ideas and then we can select :
 - Combine flux and significance maps
 - Joint TS maps
 
-- Assignees: Kirsty, Quentin (?) + ...
+- Assignees: Kirsty, Quentin + ...
 
 ### Sensitivity
 
@@ -49,13 +49,13 @@ For more throwing in many ideas and then we can select :
 ### Flux points statistics?
 
 - Maybe as a improvement as it could be a dedicated paper in itself?
-- Assignees: Quentin? + ...
+- Assignees: Quentin + ...
 
 ### Additional improvements 
 
 - Timing utilities
-- Nested model utilities
-- multi-processing support
+- Nested model utilities (Quentin)
+- multi-processing support (Quentin)
 - energy dep morphology
 - DevOps
 
