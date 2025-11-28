@@ -4,11 +4,19 @@ Welcome to the gammapy-2.0-paper wiki!
 Possible outline for the paper following our initial discussion.
 For more throwing in many ideas and then we can select :
 
-## Introduction and scope
+## Proposed skeleton
+
+### Introduction and scope
 
 - Briefly present the context and main goals of gammapy and briefly the architecture (a brief summary of paper 1)
 - Make a short list of new analysis & technical implementation that will not be discussed in details later on 
 - Emphasis on multi-instrument support
+
+### Event types and multi-instrument support
+
+- Validation for more instruments: LST-1, HAWC, Veritas, Astri (?)
+- Combine flux and significance maps
+- Joint TS maps
 
 ### Sensitivity
 
@@ -30,7 +38,15 @@ For more throwing in many ideas and then we can select :
 - Implementation in gammapy `Sampler`
 - Example usage: 
 
-### DevOps improvements 
+### Flux points statistics?
+
+### Additional improvements 
+
+- Timing utilities
+- Nested model utilities
+- multi-processing support
+- energy dep morphology
+- DevOps
 
 
 ## Possible focus : an enhanced package for multi-instrument analyses 
