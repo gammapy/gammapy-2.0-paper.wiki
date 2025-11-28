@@ -18,17 +18,23 @@ For more throwing in many ideas and then we can select :
 - Combine flux and significance maps
 - Joint TS maps
 
+- Assignees: Kirsty, Quentin (?) + ...
+
 ### Sensitivity
 
 - Recall Cowan et al (2011)
 - Implementation in gammapy `Estimators`
 - Example usage and figure
 
+- Assignees: Atreyee + ...
+
 ### Butterfly/bowtie plots and sampling
 
 - Error propagation theory
 - Sampling from the covariance
 - Example use case on pathological situation
+
+- Assignees: Régis, +...
 
 ### Bayesian analysis & nested sampling
 
@@ -38,7 +44,12 @@ For more throwing in many ideas and then we can select :
 - Implementation in gammapy `Sampler`
 - Example usage: 
 
+- Assignees: Fabio + ...
+
 ### Flux points statistics?
+
+- Maybe as a improvement as it could be a dedicated paper in itself?
+- Assignees: Quentin? + ...
 
 ### Additional improvements 
 
