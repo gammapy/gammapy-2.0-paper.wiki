@@ -4,19 +4,33 @@ Welcome to the gammapy-2.0-paper wiki!
 Possible outline for the paper following our initial discussion.
 For more throwing in many ideas and then we can select :
 
-## Introduction
+## Introduction and scope
 
 - Briefly present the context and main goals of gammapy and briefly the architecture (a brief summary of paper 1)
 - Make a short list of new analysis & technical implementation that will not be discussed in details later on 
+- Emphasis on multi-instrument support
 
-### DevOps improvments 
+### Sensitivity
 
-### Section on the butterfly and sampling
+- Recall Cowan et al (2011)
+- Implementation in gammapy `Estimators`
+- Example usage and figure
 
- Why it is not that easy when propagating the errors. What is the limitations and why you should be careful. Present new sampling approach.
+### Butterfly/bowtie plots and sampling
 
-### Nested sampling
- Short intro (will be used later for MWL comparison)
+- Error propagation theory
+- Sampling from the covariance
+- Example use case on pathological situation
+
+### Bayesian analysis & nested sampling
+
+- Introduction to bayesian analysis and nested sampling
+  - How far do we want to go? 
+  - expanded version of the tutorials. Rely on the literature
+- Implementation in gammapy `Sampler`
+- Example usage: 
+
+### DevOps improvements 
 
 
 ## Possible focus : an enhanced package for multi-instrument analyses 
