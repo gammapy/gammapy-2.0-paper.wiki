@@ -56,8 +56,8 @@ For more throwing in many ideas and then we can select :
 - Timing utilities
 - Nested model utilities (Quentin)
 - multi-processing support (Quentin)
-- energy dep morphology
-- DevOps
+- energy dep morphology (Kirsty)
+- DevOps 
 
 
 ## Possible focus : an enhanced package for multi-instrument analyses 
