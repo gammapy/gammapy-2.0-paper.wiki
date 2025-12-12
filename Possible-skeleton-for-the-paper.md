@@ -53,8 +53,8 @@ For more throwing in many ideas and then we can select :
 
 ### Additional improvements 
 
-- Timing utilities
-- Nested model utilities (Quentin)
+- Timing utilities (Claudio)
+- Nested model utilities (Kirsty/Quentin)
 - multi-processing support (Quentin)
 - energy dep morphology (Kirsty)
 - DevOps 
