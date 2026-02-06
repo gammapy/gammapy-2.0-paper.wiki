@@ -1,5 +1,52 @@
-## 6th Feb
+# 13th Feb
 
-Agenda:
+## Agenda
+- we will receive a number of updates from last week
+   - Regis: butterfly section
+   - Fabio: plot for the bayesian sampling section
+   - Atreyee: sensitivity section
+   - Kirsty: comprehensive list for DevOps
+
+# 6th Feb
+
+## Agenda:
 - discussion on the LOC figures and text
 - update from Régis on "Error propagation and butterfly plots"
+
+## Minutes
+
+### Example plot for the bayesian sampling
+- to use a light curve
+- fake temp model of source that is bright and disappeats after a while
+- compare the UL that the algorithm finds (expectation vs the actual sensitivity)
+- create a case where we have 1 or 2 obs with CTAO and sample over a small time interval and extract the light curve
+- one plot is probably enough
+- probably don't want to include one that has the function of brightness as we want to stay with the proper output (further plots would be for another dedicated paper)
+
+
+
+### Update on the butterfly
+- Regis added a script that takes the code from v1.3 so that it can be compared to v2.0
+- the band will be created for both versions
+- two cases are shown, a power law with 30% uncertainty in index and amplitude
+- then for the ECPL with 20% uncertainty -- it is important to show this figure because the error propagation becomes obviously incorrect
+- we will go for a LogPL and ECPL, and extend to lower energies so that we can see the effect at both ends
+
+
+### LOC etc
+- we made the decision to include the LOC of the first plot but include a separate bar that includes the tutorials to really show how much those increasd
+- we can look into the number of new contributors for v2.0 (we have an evolving code in which contributors leave and we have new ones join)
+- possibly the subpackage but tbd
+
+
+### HAWC simulations for the sensitivity plots
+- Atreyee started the simulations here but is not quite finished
+- making a spectra of the sensitivity 
+- also making some TS maps
+
+
+### What image for the nested sampling?
+- initial idea was for the joint crab multi-instrument but there are so many parameters for the corner plot
+https://github.com/bkhelifi/CADS_2025/blob/2bce9b662ebc10da01757e226b53cb53a603c303/Advanced_handson/joint_crab/joint_crab_start.ipynb
+- instead we can exploit an EBL model (Fabio will try to create that for next week)
+-  probably to use it on PKS 2155 will be nice and should be able to fit more than just a PL
