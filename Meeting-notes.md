@@ -5,7 +5,16 @@
    - Regis: butterfly section
    - Fabio: plot for the bayesian sampling section
    - Atreyee: sensitivity section
-   - Kirsty: comprehensive list for DevOps
+
+
+### Kirsty: comprehensive list for DevOps
+- towncrier for change log
+- distributed wheels on PyPI
+    - Utilise OpenAstronomy in our release workflow to build wheels
+- matamo replaced google analytics
+- added benchmarking
+- replaced cython code with jitted code
+- fixed memory leaks with caching
 
 # 6th Feb
 
