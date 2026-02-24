@@ -1,3 +1,20 @@
+# 27th Feb
+### Comprehensive list for DevOps
+- towncrier for change log
+- distributed wheels on PyPI
+    - Utilise OpenAstronomy in our release workflow to build wheels
+- matamo replaced google analytics
+- added benchmarking
+- replaced cython code with jitted code
+- fixed memory leaks with caching
+- test all rst and docstring exhaustively
+- usage of pre-commit CI and ruff formatting
+- deprecation system inspired by Astropy
+- adaptation to numpy 2.0
+- versioning of gammapy-data
+- pydata sphinx theme directly
+
+
 # 13th Feb
 
 ## Agenda
@@ -6,15 +23,6 @@
    - Fabio: plot for the bayesian sampling section
    - Atreyee: sensitivity section
 
-
-### Kirsty: comprehensive list for DevOps
-- towncrier for change log
-- distributed wheels on PyPI
-    - Utilise OpenAstronomy in our release workflow to build wheels
-- matamo replaced google analytics
-- added benchmarking
-- replaced cython code with jitted code
-- fixed memory leaks with caching
 
 # 6th Feb
 
