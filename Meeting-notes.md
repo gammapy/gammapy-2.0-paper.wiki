@@ -59,3 +59,19 @@
 https://github.com/bkhelifi/CADS_2025/blob/2bce9b662ebc10da01757e226b53cb53a603c303/Advanced_handson/joint_crab/joint_crab_start.ipynb
 - instead we can exploit an EBL model (Fabio will try to create that for next week)
 -  probably to use it on PKS 2155 will be nice and should be able to fit more than just a PL
+
+
+# 30th January
+
+**Show a plot with the number of tutorials in 1.0  and 2.0 and  percentage of liens of code, docs, tuto, etc**
+- 2.0 additions
+- gammapy-data, gammapy-mwl, benchmark evolution???, 
+- documentation strongly improved
+- topics to describe 
+- other software papers are showing this (i.e. astropy)
+- look at the CLOK code from v1.0 paper (kirsty will generate this)
+- 50\% more tutorials significant change
+- 3 or 4 metrics (v1.0 vs v2.0) histogram
+- Developer team: Lead Dev evolution, number of contributors (and new comers ?)
+- matomo plots of world map accessing docs ? Bruno will look into this
+- citations evolution (ADS)
