@@ -1,10 +1,8 @@
 # 27th Feb
 ### Comprehensive list for DevOps
-- towncrier for change log
 - distributed wheels on PyPI
     - Utilise OpenAstronomy in our release workflow to build wheels
 - matamo replaced google analytics
-- added benchmarking
 - replaced cython code with jitted code
 - fixed memory leaks with caching
 - test all rst and docstring exhaustively
