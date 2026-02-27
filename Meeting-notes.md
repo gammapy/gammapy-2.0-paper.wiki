@@ -1,16 +1,26 @@
 # 27th Feb
-### Comprehensive list for DevOps
+## Comprehensive list for DevOps
 - distributed wheels on PyPI
     - Utilise OpenAstronomy in our release workflow to build wheels
 - matamo replaced google analytics
 - replaced cython code with jitted code
-- fixed memory leaks with caching
+- fixed memory leaks with caching (could remove this)
 - test all rst and docstring exhaustively
 - usage of pre-commit CI and ruff formatting
 - deprecation system inspired by Astropy
 - adaptation to numpy 2.0
 - versioning of gammapy-data
 - pydata sphinx theme directly
+
+### Notes
+- Footnote for 'this is obtained from an ADS script taking unique citations from Zenodo and referred papers.
+- remove the white background for Matomo
+
+2-3 paragraphs for DevOps
+- distribute wheels to deal with various architectures
+- explore getting rid of cyhton, introduced  a jitted version to replace this (transition phase, we have it for testing purposes and want to go to pure python with mumba)
+- v2.0 last one compatible with 1.26 numpy
+- deprecation system important as we are in the major stage (1.1)
 
 
 # 13th Feb
