@@ -1,3 +1,14 @@
+# 13th Mar
+## Outstanding section to be written:
+
+0. Abstract (to be done once the rest is written)
+1. Introduction (to be done once the rest is written)
+2. Enhanced joint analysis support 
+3. Error propagation and butterfly plots
+6. Upper limits limitation
+9. Conclusion (to be done once the rest is written)
+
+
 # 27th Feb
 ## Comprehensive list for DevOps
 - distributed wheels on PyPI
